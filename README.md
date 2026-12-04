@@ -16,8 +16,10 @@ Boolean Functions
 
 ## Design / RTL Program
 
+<img width="1897" height="973" alt="Screenshot 2026-12-04 161701" src="https://github.com/user-attachments/assets/36baccaf-eef7-499e-ad55-d80bd27df444" />
 
 ## **Testbench Program
+<img width="1916" height="1078" alt="Screenshot 2026-12-04 161755" src="https://github.com/user-attachments/assets/b17fb6f0-a57d-486f-9ff1-0391802b7b0c" />
 
 
 
@@ -85,6 +87,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
+<img width="1635" height="747" alt="Screenshot 2026-12-04 162127" src="https://github.com/user-attachments/assets/2126379f-98c3-4e8d-83b8-6e2a3ae27217" />
+<img width="1645" height="697" alt="Screenshot 2026-12-04 162202" src="https://github.com/user-attachments/assets/6bb7b4ee-c1c6-4b41-a5e6-141fdcf991f0" />
 
 ## Viva-Voce Questions
 
